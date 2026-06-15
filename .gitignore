@@ -1,0 +1,23 @@
+# MATLAB
+*.asv
+*.m~
+*.mat
+*.mexw64
+*.mexw32
+*.slxc
+slprj/
+octave-workspace
+
+# Generated figures / exports
+*.png
+*.jpg
+*.pdf
+*.eps
+*.fig
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
